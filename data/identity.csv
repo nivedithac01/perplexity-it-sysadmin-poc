@@ -1,0 +1,11 @@
+user,role,mfa_enabled,last_login,status
+alice.johnson@perplexity.ai,Engineer,yes,2026-03-25,active
+bob.smith@perplexity.ai,Designer,yes,2026-03-24,active
+carol.williams@perplexity.ai,PM,no,2026-03-20,active
+dave.chen@perplexity.ai,Engineer,yes,2026-03-25,active
+eve.taylor@perplexity.ai,Marketing,yes,2026-03-23,active
+frank.wilson@perplexity.ai,Engineer,yes,2026-03-25,active
+grace.lee@perplexity.ai,HR,no,2026-03-18,active
+henry.brown@perplexity.ai,Finance,yes,2026-03-22,active
+iris.garcia@perplexity.ai,Engineer,yes,2026-03-25,active
+jack.martinez@perplexity.ai,Sales,yes,2026-03-24,active

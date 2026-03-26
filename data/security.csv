@@ -1,0 +1,8 @@
+check,status,last_scan
+FileVault encryption (all macOS),pass,2026-03-26
+BitLocker encryption (all Windows),fail,2026-03-26
+Okta MFA enforcement,fail,2026-03-26
+Endpoint protection agent,pass,2026-03-26
+OS patch compliance (< 30 days),pass,2026-03-25
+Admin account audit,pass,2026-03-24
+Offboarded user access revocation,pass,2026-03-26

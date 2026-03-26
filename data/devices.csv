@@ -1,0 +1,11 @@
+device,os,encrypted,mdm_enrolled,compliant,assigned_to
+MBP-001,macOS 14.3,yes,yes,yes,alice.johnson
+MBP-002,macOS 14.2,yes,yes,yes,bob.smith
+WIN-003,Windows 11,yes,yes,yes,carol.williams
+MBP-004,macOS 14.3,yes,yes,yes,dave.chen
+MBP-005,macOS 14.1,no,yes,no,eve.taylor
+WIN-006,Windows 11,yes,no,no,frank.wilson
+MBP-007,macOS 14.3,yes,yes,yes,grace.lee
+MBP-008,macOS 14.3,yes,yes,yes,henry.brown
+WIN-009,Windows 11,yes,yes,yes,iris.garcia
+MBP-010,macOS 14.0,yes,yes,yes,jack.martinez
